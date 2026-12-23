@@ -21,7 +21,7 @@ PRODUCTS = [
     {"id": 10, "name": "بسطيلات ",       "box": 40},
 ]
 
-st.set_page_config(page_title="حلويات بالجملة", page_icon="🍬", layout="wide")
+st.set_page_config(page_title="حلويات مغربية", page_icon="🍬", layout="wide")
 db.init_db()
 
 # ============ الجلسة ============
