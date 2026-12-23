@@ -37,8 +37,8 @@ def price_box(pieces):
 
 # ============ الشريط الجانبي ============
 with st.sidebar:
-    st.title("🍬 حلويات بالجملة")
-    st.caption("الطلب بالجملة للحوانت")
+    st.title("🍬 حلويات مغربية ")
+    st.caption("الطلب بالجملة للمتاجر ومنازل")
 
     if st.session_state.user:
         u = st.session_state.user
